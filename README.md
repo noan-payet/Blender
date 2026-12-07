@@ -3,3 +3,8 @@ Learning Blender
 
 ## First Day
 Make a branch tree
+
+### Reference
+<img width="489" height="408" alt="ref_d&#39;épine" src="https://github.com/user-attachments/assets/84b28d68-6f77-46c5-b105-0009ea2bb677" />
+<img width="503" height="396" alt="ref_d&#39;épine2" src="https://github.com/user-attachments/assets/dc5163a1-06d2-495e-94ad-f662a8061b24" />
+<img width="487" height="409" alt="ref_d&#39;épine1" src="https://github.com/user-attachments/assets/dcbfb334-6630-47e8-987b-cec4fe93435b" />
