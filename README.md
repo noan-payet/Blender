@@ -11,5 +11,9 @@ Make a branch tree
 
 
 ## Day 2
-Learn what is the modifier Boolean.
-It's a modifier to make holes in your mesh.
+### Modifier
+- Boolean.
+It's a modifier to make holes in your mesh, or to not have triangle inside a mesh.
+
+- Solidify
+It's a modifier to transform the revert faces in a mesh by extern faces.
