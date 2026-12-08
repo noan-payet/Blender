@@ -1,4 +1,4 @@
-<img width="1600" height="707" alt="First Day Blender (1)" src="https://github.com/user-attachments/assets/0b0088cd-85b7-49c3-b096-95e7cd21184e" /># Blender
+# Blender
 Learning Blender
 
 ## First Day
@@ -10,6 +10,7 @@ Make a branch tree
 <img width="487 * 0.5" height="409 * 0.5" alt="ref_d&#39;épine1" src="https://github.com/user-attachments/assets/dcbfb334-6630-47e8-987b-cec4fe93435b" />
 
 ### Result
+<img width="1600" height="707" alt="First Day Blender (1)" src="https://github.com/user-attachments/assets/0b0088cd-85b7-49c3-b096-95e7cd21184e" />
 ![Uploading F<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="707" viewBox="0 0 1600 707">
 <title>First Day Blender.obj</title>
