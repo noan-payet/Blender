@@ -11,7 +11,7 @@ Make a branch tree
 
 ### Result
 <img width="1600" height="707" alt="First Day Blender (1)" src="https://github.com/user-attachments/assets/0b0088cd-85b7-49c3-b096-95e7cd21184e" />
-![Uploading F<?xml version="1.0" encoding="UTF-8"?>
+<!--![Uploading F<?xml version="1.0" encoding="UTF-8"?>-->
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="707" viewBox="0 0 1600 707">
 <title>First Day Blender.obj</title>
 <!-- Innerscene 3D Viewer vector export (obj) -->
