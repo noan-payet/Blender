@@ -13,7 +13,7 @@ Make a branch tree
 <img width="1600" height="707" alt="First Day Blender (1)" src="https://github.com/user-attachments/assets/0b0088cd-85b7-49c3-b096-95e7cd21184e" />
 <!--![Uploading F<?xml version="1.0" encoding="UTF-8"?>-->
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="707" viewBox="0 0 1600 707">
-<title>First Day Blender.obj</title>
+<!--<title>First Day Blender.obj</title>-->
 <!-- Innerscene 3D Viewer vector export (obj) -->
 <rect width="1600" height="707" fill="#ffffff"/>
 <path d="M1241.04 164.81L1243.57 165.01L1249.5 162.31ZM1249.5 162.31L1248.62 172.48L1254.28 169.21ZM1249.5 162.31L1243.57 165.01L1248.62 172.48ZM1236.09 166.92L1243.57 165.01L1241.04 164.81Z" fill="rgb(199,199,209)" stroke="rgb(199,199,209)" stroke-width="0.5"/>
